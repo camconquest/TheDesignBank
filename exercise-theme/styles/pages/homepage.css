@@ -1,2 +1,23 @@
 #page_home {
+	#hero {
+		background-repeat: no-repeat;
+		background-size: cover;
+		background-image: url("../assets/images/Header-Image-Mobile.jpg");
+		background-color: rgba(0, 0, 0, 0.3);
+		background-blend-mode: multiply;
+
+		display: grid;
+		place-items: center;
+
+		min-height: 50vh;
+
+		@media (min-width: 403px) {
+			background-image: url("../assets/images/Header-Image.jpg");
+			height: 100vh;
+		}
+
+		.logo {
+			max-width: min(90vw, 992px);
+		}
+	}
 }

@@ -15,6 +15,15 @@ export default defineConfig({
 					}
 				}
 			}
+		},
+		{
+			name: "ignore-theme-assets",
+			enforce: "pre",
+			resolveId(source) {
+				if (source.startsWith("../assets/")) {
+					return { id: source, external: true };
+				}
+			}
 		}
 	],
 	build: {
