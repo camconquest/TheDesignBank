@@ -1,0 +1,16 @@
+{
+	"name": "thedesignbank",
+	"version": "1.0.0",
+	"description": "---",
+	"main": "index.js",
+	"scripts": {
+		"build": "vite build",
+		"watch": "vite build --watch"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"vite": "^8.4.2"
+	}
+}
