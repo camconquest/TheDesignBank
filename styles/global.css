@@ -2,3 +2,11 @@ body {
 	font-size: 16px;
 	background-color: var(--bg-color);
 }
+
+section {
+	padding-block: 7rem;
+}
+
+img {
+	max-width: 100%;
+}

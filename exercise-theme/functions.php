@@ -27,10 +27,10 @@ function exercise_theme_assets()
     );
 
     // Vite compiled CSS
-    $compiled_css = get_template_directory() . '/dist/main.min.css';
+    $compiled_css = get_template_directory() . '/styles/main.min.css';
     wp_enqueue_style(
         'exercise-main',
-        get_template_directory_uri() . '/dist/main.min.css',
+        get_template_directory_uri() . '/styles/main.min.css',
         array('bootstrap-css', 'exercise-style'),
         file_exists($compiled_css) ? filemtime($compiled_css) : '1.0'
     );

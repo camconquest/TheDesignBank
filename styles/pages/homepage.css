@@ -20,4 +20,24 @@
 			max-width: min(90vw, 992px);
 		}
 	}
+
+	#services {
+		padding-block: 0;
+
+		#services-images {
+			padding-block: 3rem;
+
+			img {
+				width: 100%;
+			}
+
+			.img-col:nth-of-type(2) {
+				@media (max-width: 992px) {
+					padding-block: calc(
+						var(--bs-gutter-x) * 0.5
+					); /* add spacing between images for any screens under lg breakpoint, same formula used by bootstrap for col guttering */
+				}
+			}
+		}
+	}
 }

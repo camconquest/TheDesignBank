@@ -25,7 +25,7 @@ On completion, submit the GitHub or Bitbucket, with **code and database sql file
 
 Use Git as you would normally, committing when you would normally, branching if necessary.
 
-If there are any questions, please reach out to web@thedesignbank.co.uk 
+If there are any questions, please reach out to web@thedesignbank.co.uk
 
 ---
 
@@ -33,8 +33,14 @@ If there are any questions, please reach out to web@thedesignbank.co.uk
 
 **!! Important make sure that docker deamon is installed and working !!**
 
-Change the 'Volumes' in the 'compose.yml' to link your local folders with those on the docker image.  Run `docker-compose up -d` this will build the containers, and install WordPress in your local folder.
+Change the 'Volumes' in the 'compose.yml' to link your local folders with those on the docker image. Run `docker-compose up -d` this will build the containers, and install WordPress in your local folder.
 
 Once this has completed you should be able to setup the WordPress site on http://localhost:8080/
 
 ---
+
+# Folder Structure
+
+/exercise-theme is the main theme we are creating, it includes all php files and a /styles folder containing one minified css file. The main styles folder is kept outside of /exercise-theme so wordpress only gets the minified file.
+
+CSS is minified using Vite

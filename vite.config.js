@@ -8,7 +8,7 @@ export default defineConfig({
 		{
 			name: "watch-all-css",
 			buildStart() {
-				const stylesDir = resolve(__dirname, "exercise-theme/styles");
+				const stylesDir = resolve(__dirname, "styles");
 				for (const file of readdirSync(stylesDir)) {
 					if (file.endsWith(".css")) {
 						this.addWatchFile(resolve(stylesDir, file));
@@ -27,7 +27,7 @@ export default defineConfig({
 		}
 	],
 	build: {
-		outDir: "exercise-theme/dist",
+		outDir: "exercise-theme/styles",
 		emptyOutDir: true,
 		watch: {
 			chokidar: {
@@ -37,7 +37,7 @@ export default defineConfig({
 		},
 
 		rollupOptions: {
-			input: resolve(__dirname, "exercise-theme/styles/main.css"),
+			input: resolve(__dirname, "styles/main.css"),
 			output: {
 				assetFileNames: "main.min.css"
 			}
