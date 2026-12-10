@@ -46,13 +46,19 @@ get_header();
         <div id="services-images" class="container-fluid">
             <div class="row">
                 <div class="col-lg-4 img-col">
-                    <img class="img-fluid" src="<?php echo get_template_directory_uri(); ?>/assets/images/Image-1.jpg" alt="">
+                    <div class="img-wrap">
+                        <img class="img-fluid" src="<?php echo get_template_directory_uri(); ?>/assets/images/Image-1.jpg" alt="">
+                    </div>
                 </div>
                 <div class="col-lg-4 img-col">
-                    <img class="img-fluid" src="<?php echo get_template_directory_uri(); ?>/assets/images/Image-2.jpg" alt="">
+                    <div class="img-wrap">
+                        <img class="img-fluid" src="<?php echo get_template_directory_uri(); ?>/assets/images/Image-2.jpg" alt="">
+                    </div>
                 </div>
                 <div class="col-lg-4 img-col">
-                    <img class="img-fluid" src="<?php echo get_template_directory_uri(); ?>/assets/images/Image-3.jpg" alt="">
+                    <div class="img-wrap">
+                        <img class="img-fluid" src="<?php echo get_template_directory_uri(); ?>/assets/images/Image-3.jpg" alt="">
+                    </div>
                 </div>
             </div>
         </div>

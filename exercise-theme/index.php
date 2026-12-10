@@ -3,9 +3,6 @@
 <div id="page_home">
 
     <section id="hero">
-        <div class="container">
-            testing
-        </div>
     </section>
 </div>
 

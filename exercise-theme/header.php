@@ -12,4 +12,16 @@
 </head>
 
 <body <?php body_class() ?>>
-    <header id="header"></header>
+    <header id="header">
+        <div class="container-fluid">
+            <div class="row">
+                <nav class="col">
+                    <?php
+                    wp_nav_menu(array(
+                        'theme_location' => 'header_nav'
+                    ));
+                    ?>
+                </nav>
+            </div>
+        </div>
+    </header>

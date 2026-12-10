@@ -3,7 +3,6 @@
 	src: url("../assets/fonts/DMSans-Regular.ttf");
 }
 
-h1,
 h2,
 p,
 span {
@@ -12,25 +11,30 @@ span {
 	text-wrap: pretty;
 }
 
-h1,
-.heading-1 {
-	font-weight: 700;
-	font-size: 9rem;
-}
-
 h2,
 .heading-2 {
 	font-weight: 400;
 	font-size: clamp(1.75rem, 1.32vw + 1.42rem, 3rem);
+	margin-bottom: 2rem;
 }
 
-p {
+p,
+li {
 	font-size: clamp(1.25rem, 0.26vw + 1.18rem, 1.5rem);
+}
+
+p:not(:last-child) {
+	margin-bottom: 2rem;
 }
 
 a {
 	color: inherit;
+
+	font-weight: inherit;
 	font-size: inherit;
 	font-family: inherit;
+
 	text-decoration: underline;
+	text-underline-offset: 0.3rem;
+	text-decoration-thickness: 0.1rem;
 }

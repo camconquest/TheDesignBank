@@ -1,5 +1,11 @@
+@import "reset.css";
+
 @import "variables.css";
 @import "global.css";
 @import "typography.css";
 
+@import "layout/header.css";
+@import "layout/footer.css";
+
+/* Pages */
 @import "pages/homepage.css";
