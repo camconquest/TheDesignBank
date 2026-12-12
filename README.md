@@ -43,4 +43,4 @@ Once this has completed you should be able to setup the WordPress site on http:/
 
 /exercise-theme is the main theme we are creating, it includes all php files and a /styles folder containing one minified css file. The main styles folder is kept outside of /exercise-theme so wordpress only gets the minified file.
 
-CSS is minified using Vite
+CSS is minified using Vite, to create the minified file, run docker as normal, and open any of the existing CSS files and save it. This should create the minified file for you.
